@@ -1,0 +1,31 @@
+# ========================
+# Server (Spring Boot / STS)
+# ========================
+cad-project/target/
+cad-project/.classpath
+cad-project/.project
+cad-project/.settings/
+cad-project/.factorypath
+cad-project/.idea/
+cad-project/*.iml
+
+# ========================
+# Frontend (React / Node.js)
+# ========================
+my-react-app/node_modules/
+my-react-app/build/
+my-react-app/.env.local
+my-react-app/.env.development.local
+my-react-app/.env.test.local
+my-react-app/.env.production.local
+my-react-app/.cache/
+my-react-app/.vscode/
+my-react-app/*.log
+
+# ========================
+# General
+# ========================
+.DS_Store
+*.log
+*.tmp
+*.swp

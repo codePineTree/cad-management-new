@@ -1,0 +1,11 @@
+package com.cad.cadproject.mapper;
+
+import org.apache.ibatis.annotations.Mapper;
+import java.util.List;
+import java.util.Map;
+
+@Mapper
+public interface TestMapper {
+    // TestDb 테이블의 TestDescNo, TestDesc 조회
+    List<Map<String, Object>> selectTest();
+}
